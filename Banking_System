@@ -1,6 +1,6 @@
 from abc import ABC, abstractmethod
 
-# --- 1. ABSTRACTION & INHERITANCE (Class Induk) ---
+# ABSTRACTION & INHERITANCE (Class Induk) ---
 class AkunBank(ABC):
     def __init__(self, nomor_rekening, nama_pemilik, saldo_awal, pin):
         self.nomor_rekening = nomor_rekening
@@ -43,7 +43,7 @@ class AkunBank(ABC):
         pass
 
 
-# --- 2. INHERITANCE (Subclass 1: Akun Tabungan) ---
+# INHERITANCE (Subclass 1: Akun Tabungan) ---
 class AkunTabungan(AkunBank):
     def __init__(self, nomor_rekening, nama_pemilik, saldo_awal, pin, suku_bunga):
         super().__init__(nomor_rekening, nama_pemilik, saldo_awal, pin)
@@ -57,7 +57,7 @@ class AkunTabungan(AkunBank):
         print(f"Suku Bunga   : {self.suku_bunga}%")
 
 
-# --- 3. INHERITANCE (Subclass 2: Akun Bisnis) ---
+# INHERITANCE (Subclass 2: Akun Bisnis) ---
 class AkunBisnis(AkunBank):
     def __init__(self, nomor_rekening, nama_pemilik, saldo_awal, pin, limit_harian):
         super().__init__(nomor_rekening, nama_pemilik, saldo_awal, pin)
@@ -71,7 +71,7 @@ class AkunBisnis(AkunBank):
         print(f"Limit Harian : Rp{self.limit_harian:,}")
 
 
-# --- 4. SIMULASI / PROGRAM UTAMA ---
+# SIMULASI / PROGRAM UTAMA ---
 if __name__ == "__main__":
     print("=== SELAMAT DATANG DI BANK PYTHON ===")
 
